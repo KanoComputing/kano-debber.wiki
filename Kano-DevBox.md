@@ -3,7 +3,6 @@ Kano DevBox is a VirtualBox environment to develop Kano applications.
 ## Installation and setup
 
 1\. Download the latest VirtualBox 4.3 for your system (OS X, Linux or Windows):
-
 https://www.virtualbox.org/wiki/Downloads
 ![VirtualBox download page](http://i.imgur.com/1mCOfAq.png)
 
@@ -33,7 +32,7 @@ OS X
 ![Host-only networks](http://i.imgur.com/90I8iye.png)
 
 4\. Download Kano-Devbox image:
- - Link: http://dev.kano.me/public/Kano_Devbox_0.3.1.zip
+ - Link: http://dev.kano.me/public/Kano_Devbox_0.4.zip
  - Extract the 2 files in the zip file into a folder of your choice
 
 5\. Import Kano-Devbox image
