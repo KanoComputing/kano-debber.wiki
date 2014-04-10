@@ -46,8 +46,8 @@ OS X:
 
 [7.] Now you are ready to start the dev environment!
   - Simply click Start
-![Start](http://i.imgur.com/1I8f9q4.png)
-  - Happy [development](https://github.com/KanoComputing/make-snake/wiki/Development)!
+
+[8.] User password is `x`
 
 Note:
 VT-x is needed, if not, please enable it in BIOS.
