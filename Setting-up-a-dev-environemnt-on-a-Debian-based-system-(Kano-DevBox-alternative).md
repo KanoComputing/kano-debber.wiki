@@ -50,7 +50,7 @@ kano-profile requires a profile.json for kano apps to look for.
     "device_id":"1234"
 }
 ```
-In order to find the MAC address type: `ifconfig | grep HWaddr`.
+In order to find the MAC address type: `ifconfig | grep HWaddr`.<br>
 In [USERNAME] put your username. 
 
 ## Start developing
