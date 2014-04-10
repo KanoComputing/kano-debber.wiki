@@ -1,15 +1,5 @@
 How to setup the make-snake dev enviroment on a Debian Based system, without using the [Kano DevBox](https://github.com/KanoComputing/kano-debber/wiki/Kano-DevBox).
 
-## Install *python* and *pip*
-
-### Make sure both are on your system
-`python --version`<br>
-`pip --version`
-
-### If not then install them
-
-`sudo apt-get install python-pip` or by following this [instructions](http://pip.readthedocs.org/en/latest/installing.html)
-
 ## Install kano-debber
 
 Download and extract the latest version
