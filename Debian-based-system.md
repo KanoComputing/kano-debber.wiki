@@ -1,4 +1,4 @@
-How to setup the make-snake dev environment on a Debian Based system, without using the [Kano DevBox](https://github.com/KanoComputing/kano-debber/wiki/Kano-DevBox).
+How to setup the make-snake dev environment on a Debian based system, without using the [Kano DevBox](https://github.com/KanoComputing/kano-debber/wiki/Kano-DevBox).
 
 ## Install kano-debber
 
