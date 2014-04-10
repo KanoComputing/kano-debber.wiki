@@ -13,17 +13,21 @@ https://www.virtualbox.org/wiki/Downloads
  - Go to VirtualBox > Preferences > Network
  - In NAT Networks tab, click [+], accept default
 
-Linux:
+Linux
+
 ![NAT Networks](http://i.imgur.com/GPC0nfl.png)
 
-OS X:
+OS X
+
 ![NAT Networks](http://i.imgur.com/XiWVzwF.png)
  - In Host-only Networks tab, click [+], accept default
 
-Linux:
+Linux
+
 ![Host-only networks](http://i.imgur.com/7oUMiAX.png)
 
-OS X:
+OS X
+
 ![Host-only networks](http://i.imgur.com/81tOlDy.png)
 
 4\. Download Kano-Devbox image:
