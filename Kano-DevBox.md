@@ -1,6 +1,6 @@
 Kano DevBox is a VirtualBox environment to develop Kano applications. 
 
-##Installation and setup
+## Installation and setup
 
 1\. Download the latest VirtualBox 4.3 for your system (OS X, Linux or Windows):
 https://www.virtualbox.org/wiki/Downloads
@@ -14,20 +14,16 @@ https://www.virtualbox.org/wiki/Downloads
  - In NAT Networks tab, click [+], accept default
 
 Linux
-
 ![NAT Networks](http://i.imgur.com/GPC0nfl.png)
 
 OS X
-
 ![NAT Networks](http://i.imgur.com/XiWVzwF.png)
  - In Host-only Networks tab, click [+], accept default
 
 Linux
-
 ![Host-only networks](http://i.imgur.com/7oUMiAX.png)
 
 OS X
-
 ![Host-only networks](http://i.imgur.com/81tOlDy.png)
 
 4\. Download Kano-Devbox image:
@@ -51,12 +47,13 @@ OS X
 7\. Now you are ready to start the dev environment!
   - Simply click Start
 
-8\.
+## Passwords
 
-- user name: `user`
-- user password: `x`
-- root password: `x`
+- user name is `user`
+- user password is `x`
+- root password is `x`
 
-Note:
+## Note
+
 VT-x is needed, if not, please enable it in BIOS.
 We are working on a non-VT-x image.
