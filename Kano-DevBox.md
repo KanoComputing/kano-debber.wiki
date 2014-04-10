@@ -1,0 +1,54 @@
+Kano DevBox is a VirtualBox environment to develop Kano applications. 
+
+##Installation and setup
+
+[1.] Download the latest VirtualBox 4.3 for your system (OS X, Linux or Windows):
+https://www.virtualbox.org/wiki/Downloads
+![VirtualBox download page](http://i.imgur.com/1mCOfAq.png)
+
+[2.] Open the installer file you just downloaded and follow the instructions
+
+[3.] Create the network adapters (you only need to do this once):
+ - Launch VirtualBox
+ - Go to VirtualBox > Preferences > Network
+ - In NAT Networks tab, click [+], accept default
+
+Linux:
+![NAT Networks](http://i.imgur.com/GPC0nfl.png)
+
+OS X:
+![NAT Networks](http://i.imgur.com/XiWVzwF.png)
+ - In Host-only Networks tab, click [+], accept default
+
+Linux:
+![Host-only networks](http://i.imgur.com/7oUMiAX.png)
+
+OS X:
+![Host-only networks](http://i.imgur.com/81tOlDy.png)
+
+[4.] Download Kano-Devbox image:
+ - Link: http://dev.kano.me/public/Kano_Devbox_0.3.1.zip
+ - Extract the 2 files in the zip file into a folder of your choice
+
+[5.] Import Kano-Devbox image
+ - In VirtualBox select File menu > Import Appliance
+ - Select the OVF file
+![Select OVF file](http://i.imgur.com/z5eoO11.png)
+
+ - Click Import (this might take a while to import, up to 10 minutes)
+ - ![Import OVF file](http://i.imgur.com/GLQOQJW.png)
+
+[6.] Make a snapshot
+ - Click on the Snapshots button
+ - Click on the camera icon
+ - Name it "start" (for example)
+![Snapshot](http://i.imgur.com/puWufgH.png)
+
+[7.] Now you are ready to start the dev environment!
+  - Simply click Start
+![Start](http://i.imgur.com/1I8f9q4.png)
+  - Happy [development](https://github.com/KanoComputing/make-snake/wiki/Development)!
+
+Note:
+VT-x is needed, if not, please enable it in BIOS.
+If not possible, please use our non-VT-x image.
