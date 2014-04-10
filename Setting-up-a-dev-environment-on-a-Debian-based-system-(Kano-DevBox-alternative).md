@@ -14,32 +14,6 @@ Then you will need to run the two scripts to prepare your system.
 * Necessary deb packages: `sudo ./prepare-deb.py` <br>
 * Once those have been run it is time to get the repos that are available: `sudo ./kano-debber.py -g all -dbi` (this command will pull down all the repos available at the moment.)
 
-## Set kano-profile
-kano-profile requires a profile.json for kano apps to look for. 
-* We will need to create a .kanoprofile directory in your home directory:<br>
-`cd ~/`<br>
-`mkdir .kanoprofile`<br>
-`cd .kanoprofile`<br>
-
-* Make a profile directory:<br>
-`mkdir profile`<br>
-`cd profile`<br>
-
-* Create a *profile.json*:
-`vim profile.json` or `nano profile.json`
-
-* Add the following information to the *profile.json* (Taken from KanoDevBox profile):<br>
-```
-{
-    "last_save_date": "2014-04-08T03:59:43.002988",
-    "mac_addr": "[MAC ADDRESS]",
-    "username_linux": "[USERNAME]",
-    "device_id":"1234"
-}
-```
-In order to find the MAC address type: `ifconfig | grep HWaddr`.<br>
-In [USERNAME] put your username. 
-
 ## Start developing
 Now your system is ready for the kano packages.
 
