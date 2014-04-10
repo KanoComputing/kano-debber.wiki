@@ -13,9 +13,6 @@ Then you will need to run the two scripts to prepare your system.
 * Dependencies and needed programs: `sudo ./prepare-system.sh ` <br>
 * Necessary deb packages: `sudo ./prepare-deb.py` <br>
 * Once those have been run it is time to get the repos that are available: `sudo ./kano-debber.py -g all -dbi` (this command will pull down all the repos available at the moment.)
-* Set the environment for your user:
- * First create a kanousers group: `sudo groupadd kanousers` <br>
- * Add your user to that group: `sudo usermod -a -G kanousers [USERNAME]`<br>
 
 ## Set kano-profile
 kano-profile requires a profile.json for kano apps to look for. 
