@@ -1,4 +1,4 @@
-Kano DevBox is a VirtualBox environment to develop Kano applications. 
+Kano DevBox is a VirtualBox environment to develop Kano applications.
 
 ## Installation and setup
 
@@ -64,3 +64,8 @@ OS X
 
 VT-x is needed, if not, please enable it in BIOS.
 We are working on a non-VT-x image.
+
+## Changelog
+
+The changelog of the DevBox environment can be found here:
+[DevBox changelog](https://github.com/KanoComputing/kano-debber/wiki/DevBox-changelog)
