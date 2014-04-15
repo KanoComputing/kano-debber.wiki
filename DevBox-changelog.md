@@ -48,4 +48,4 @@ install kano-debber script added
 
 ## TODO
 shutdown  
-
+add git
