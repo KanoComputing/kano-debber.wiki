@@ -1,52 +1,51 @@
 ## version 0.4
-updater installed and updater icon installed
-default desktop size made bigger
+updater installed and updater icon installed  
+default desktop size made bigger  
 
 ## version 0.3.5
-prompts updated
+prompts updated  
 
 ## version 0.3.4
-install-kano-debber and install-snake scripts updated
+install-kano-debber and install-snake scripts updated  
 
 ## version 0.3.3
-kanousers group removed
+kanousers group removed  
 
 ## version 0.3.2
-sudo apt-get install openjdk-7-jre --no-install-recommends
-prompt set to user and root
+sudo apt-get install openjdk-7-jre --no-install-recommends  
+prompt set to user and root  
 
 ## version 0.3.1
 token removed from snake and debber install scripts
 
 ## version 0.3
-Debian Wheezy 7.4.0 netinst, 32-bit ISO
-Only select SSH server and System utilities at install (no GUI)
-apt-get install xorg --no-install-recommends
-apt-get install lxde-core
-apt-get install lightdm --no-install-recommends
-lxtermninal, add to desktop
-adduser user sudo
-set lightdm autologin
-network interfaces auto eth1
-apt-get install linux-headers-3.2.0-4-486
-vbox install
-kano-prepare
-disable screensaver
-http.debian.net
-pip install ipython
-rm -f /var/mail/*
-apt-get install leafpad
-apt-get install zenity --no-install-recommends
-pip install --upgrade beautifulsoup4
-desktop wallpaper added
-virtual desktops removed
-.inputrc added
-snake icon added
-snake wait keypress added
-vbox addons 4.3.10
-install kano-debber script added
+Debian Wheezy 7.4.0 netinst, 32-bit ISO  
+Only select SSH server and System utilities at install (no GUI)  
+apt-get install xorg --no-install-recommends  
+apt-get install lxde-core  
+apt-get install lightdm --no-install-recommends  
+lxtermninal, add to desktop  
+adduser user sudo  
+set lightdm autologin  
+network interfaces auto eth1  
+apt-get install linux-headers-3.2.0-4-486  
+vbox install  
+kano-prepare  
+disable screensaver  
+http.debian.net  
+pip install ipython  
+rm -f /var/mail/*  
+apt-get install leafpad  
+apt-get install zenity --no-install-recommends  
+pip install --upgrade beautifulsoup4  
+desktop wallpaper added  
+virtual desktops removed  
+.inputrc added  
+snake icon added  
+snake wait keypress added  
+vbox addons 4.3.10  
+install kano-debber script added  
 
 ## TODO
-shutdown
-add
+shutdown  
 
