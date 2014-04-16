@@ -1,3 +1,7 @@
+## version 0.4.1
+sudo apt-get install libx11-dev libxft-dev libimlib2-dev libstartup-notification0-dev libao-dev libmpg123-dev libxss-dev git --no-install-recommends  
+sudo pip install --upgrade pam
+
 ## version 0.4
 updater installed and updater icon installed  
 default desktop size made bigger  
@@ -48,5 +52,4 @@ install kano-debber script added
 
 ## TODO
 shutdown  
-add git  
 add pam
