@@ -32,7 +32,7 @@ OS X
 ![Host-only networks](http://i.imgur.com/90I8iye.png)
 
 4\. Download Kano-Devbox image:
- - Link: http://dev.kano.me/public/Kano_Devbox_0.4.zip
+ - Link: http://dev.kano.me/public/Kano_Devbox_0.4.2.zip
  - Extract the 2 files in the zip file into a folder of your choice
 
 5\. Import Kano-Devbox image
