@@ -1,3 +1,8 @@
+## version 0.4.2
+KANO wallpapers added to /usr/share/lxde/wallpapers
+KANO copyright for wallpapers added to /usr/share/lxde/wallpapers
+install scripts changed
+
 ## version 0.4.1
 sudo apt-get install libx11-dev libxft-dev libimlib2-dev libstartup-notification0-dev libao-dev libmpg123-dev libxss-dev git --no-install-recommends  
 sudo pip install --upgrade pam
