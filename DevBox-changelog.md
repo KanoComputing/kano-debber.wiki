@@ -1,7 +1,7 @@
 ## version 0.4.2
 KANO wallpapers added to /usr/share/lxde/wallpapers  
 KANO copyright for wallpapers added to /usr/share/lxde/wallpapers  
-install scripts changed
+install scripts changed  
 KANO sudoers changed
 
 ## version 0.4.1
