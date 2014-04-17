@@ -1,6 +1,6 @@
 ## version 0.4.2
-KANO wallpapers added to /usr/share/lxde/wallpapers
-KANO copyright for wallpapers added to /usr/share/lxde/wallpapers
+KANO wallpapers added to /usr/share/lxde/wallpapers  
+KANO copyright for wallpapers added to /usr/share/lxde/wallpapers  
 install scripts changed
 
 ## version 0.4.1
