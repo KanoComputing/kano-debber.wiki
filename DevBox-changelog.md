@@ -1,3 +1,7 @@
+## version 0.4.3
+install scripts updated to run prepare system
+python-slugify added
+
 ## version 0.4.2
 KANO wallpapers added to /usr/share/lxde/wallpapers  
 KANO copyright for wallpapers added to /usr/share/lxde/wallpapers  
