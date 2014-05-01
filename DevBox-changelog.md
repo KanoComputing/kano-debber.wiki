@@ -1,3 +1,8 @@
+## version 0.4.4
+apt-get install libgtk2.0-dev libmenu-cache1-dev libfm-dev
+pip install youtube_dl
+apt-get install vlc
+
 ## version 0.4.3
 install scripts updated to run prepare system  
 python-slugify added
