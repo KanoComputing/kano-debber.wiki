@@ -1,6 +1,6 @@
 Kano DevBox is a VirtualBox environment to develop Kano applications.
 
-Latest image: http://dev.kano.me/public/Kano_Devbox_0.4.2.zip  
+Latest image: http://dev.kano.me/public/devbox-0.4.5.zip
 IP address of DevBox: `192.168.56.101`
 
 ## Installation and setup
@@ -35,7 +35,7 @@ OS X
 ![Host-only networks](http://i.imgur.com/90I8iye.png)
 
 4\. Download Kano-Devbox image:
- - Link: http://dev.kano.me/public/Kano_Devbox_0.4.2.zip
+ - Link: http://dev.kano.me/public/devbox-0.4.5.zip
  - Extract the 2 files in the zip file into a folder of your choice
 
 5\. Import Kano-Devbox image
