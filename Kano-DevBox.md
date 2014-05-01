@@ -56,7 +56,7 @@ OS X
 7\. Now you are ready to start the dev environment!
  - Simply click Start
  - Welcome to your Kano DevBox desktop!
-![Desktop](http://i.imgur.com/zeAGFAe.png)
+![Desktop](http://dev.kano.me/public/devbox-screenshot.png)
 
 ## Passwords
 
