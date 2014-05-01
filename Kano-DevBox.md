@@ -63,6 +63,7 @@ OS X
 - user name is `user`
 - user password is `x`
 - root password is `x`
+IP address of DevBox: 192.168.56.101
 
 ## Note
 
