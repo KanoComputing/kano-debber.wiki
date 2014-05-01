@@ -8,7 +8,7 @@ apt-get install vlc
 
 ## version 0.4.3
 install scripts updated to run prepare system  
-kano-fonts installed now
+kano-fonts installed now  
 pip install python-slugify
 
 ## version 0.4.2
