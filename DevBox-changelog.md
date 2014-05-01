@@ -1,3 +1,6 @@
+## version 0.4.5
+kano-settings added
+
 ## version 0.4.4
 apt-get install libgtk2.0-dev libmenu-cache1-dev libfm-dev  
 pip install youtube_dl  
