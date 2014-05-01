@@ -1,8 +1,7 @@
 Kano DevBox is a VirtualBox environment to develop Kano applications.
 
-Latest image: http://dev.kano.me/public/Kano_Devbox_0.4.2.zip
-
-IP address of DevBox: 192.168.56.101
+Latest image: http://dev.kano.me/public/Kano_Devbox_0.4.2.zip  
+IP address of DevBox: `192.168.56.101`
 
 ## Installation and setup
 
@@ -63,7 +62,7 @@ OS X
 - user name is `user`
 - user password is `x`
 - root password is `x`
-IP address of DevBox: 192.168.56.101
+- IP address of DevBox: `192.168.56.101`
 
 ## Note
 
