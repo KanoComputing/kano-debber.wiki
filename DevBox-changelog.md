@@ -3,6 +3,9 @@ apt-get upgraded
 debian virtualbox packages removed  
 new virtualbox packages installed  
 new packages: xserver-xorg-video-vesa, module-assistant  
+apt-get install alsa-base alsa-utils
+all volumes set up in alsamixer
+sounds work, using aplay and speaker-test!
   
 ## version 0.4.5
 kano-settings added  
