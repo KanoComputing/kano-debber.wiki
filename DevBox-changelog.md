@@ -1,9 +1,9 @@
 ## version 0.4.6 ##
-apt-get upgraded
-debian virtualbox packages removed
-new virtualbox packages installed
-new packages: xserver-xorg-video-vesa, module-assistant
-
+apt-get upgraded  
+debian virtualbox packages removed  
+new virtualbox packages installed  
+new packages: xserver-xorg-video-vesa, module-assistant  
+  
 ## version 0.4.5
 kano-settings added  
 
