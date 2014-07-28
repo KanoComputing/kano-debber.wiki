@@ -1,3 +1,6 @@
+## version 0.4.7 ##
+chromium added
+
 ## version 0.4.6 ##
 apt-get upgraded  
 debian virtualbox packages removed  
