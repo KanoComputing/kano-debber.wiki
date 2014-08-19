@@ -1,6 +1,6 @@
 Kano DevBox is a VirtualBox environment to develop Kano applications.
 
-Latest image: http://dev.kano.me/public/devbox-0.4.5.zip  
+Latest image: http://downloads.kano.me/public/devbox047.ova
 IP address of DevBox: `192.168.56.101`
 
 ## Installation and setup
@@ -35,16 +35,15 @@ OS X
 ![Host-only networks](http://i.imgur.com/90I8iye.png)
 
 4\. Download Kano-Devbox image:
- - Link: http://dev.kano.me/public/devbox-0.4.5.zip
- - Extract the 2 files in the zip file into a folder of your choice
+ - Link: http://downloads.kano.me/public/devbox047.ova
 
 5\. Import Kano-Devbox image
  - In VirtualBox select File menu > Import Appliance
- - Select the OVF file
-![Select OVF file](http://i.imgur.com/z5eoO11.png)
+ - Select the OVA file
+![Select OVA file](http://i.imgur.com/z5eoO11.png)
 
  - Click Import (this might take a while to import, up to 10 minutes)
- - ![Import OVF file](http://i.imgur.com/GLQOQJW.png)
+ - ![Import OVA file](http://i.imgur.com/GLQOQJW.png)
 
 6\. Make a snapshot
  - Click on the Snapshots button
