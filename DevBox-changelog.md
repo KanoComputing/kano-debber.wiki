@@ -2,6 +2,8 @@
 apt-pinned jessie repo, with low priority  
 apt-get update && upgrade && dist-upgrade  
 apt-get -t jessie install gir1.2-gtk-3.0  
+apt-get -t jessie install gsettings-desktop-schemas  
+
 
 ## version 0.4.7 ##
 chromium added
