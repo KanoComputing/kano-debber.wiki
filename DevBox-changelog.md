@@ -1,7 +1,3 @@
-## version 0.5.0 ##
-dist-upgraded to jessie
-virtualbox drivers reinstalled
-
 ## version 0.4.7 ##
 chromium added
 
