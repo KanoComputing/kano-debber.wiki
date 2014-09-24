@@ -1,9 +1,9 @@
 ## version 0.5.0 ##
-apt-pinned Jessie with lower priority
-upgraded system
-installed Gtk 3.12 from Jessie
-installed new VirtualBox Guest Addons
-
+apt-pinned Jessie with lower priority  
+upgraded system  
+installed Gtk 3.12 from Jessie  
+installed new VirtualBox Guest Addons  
+  
 ## version 0.4.7 ##
 chromium added
 
